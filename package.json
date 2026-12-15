@@ -1,6 +1,6 @@
 {
   "name": "@cruk/cruk-react-components",
-  "version": "8.0.1",
+  "version": "8.0.2",
   "description": "React components implementing CRUK, RFL, SU2C & Bowelbabe designs",
   "homepage": "https://github.com/CRUKorg/cruk-react-components#readme",
   "bugs": {
@@ -61,7 +61,7 @@
     "@storybook/react-vite": "^10.5.10",
     "@swc/core": "1.16.18",
     "@types/assert": "^1.5.1",
-    "@types/node": "^24",
+    "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react-swc": "^4.2.3",
