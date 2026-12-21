@@ -100,7 +100,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Publish to Chromatic
-        uses: chromaui/action@0d3e4f43ea1ef503ce91c195428961bf55e57300 # v19.0.0
+        uses: chromaui/action@9aca33c55a08693ae01e4242ffb6b4c9dea27cbd # v19.0.1
         with:
           # Chromatic projectToken, refer to the manage page to obtain it.
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
